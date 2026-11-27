@@ -1,0 +1,8 @@
+{
+  "name": "Warung Pecahan - Game Edukasi SD",
+  "description": "Game petualangan edukatif Disuruh Emak ke Warung untuk belajar berbagai jenis pecahan (pecahan biasa, senilai, campuran, desimal, dan persen) bagi siswa Sekolah Dasar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
